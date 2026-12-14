@@ -1,0 +1,44 @@
+[
+  {
+    "storeId": "carensafe",
+    "sku": "CNS-COTTON-COMBO-40",
+    "slug": "carensafe-cotton-combo-40",
+    "name": "CareNSafe Premium Cotton Sanitary Pads",
+    "detail": "Combo | 40 Pads | 5 Month Pack",
+    "description": "A soft, reliable everyday comfort combo pack.",
+    "pricePaise": 69900,
+    "tag": "Best seller",
+    "variant": "lavender",
+    "count": "40",
+    "active": true,
+    "sortOrder": 1
+  },
+  {
+    "storeId": "carensafe",
+    "sku": "CNS-COTTON-COMBO-80",
+    "slug": "carensafe-cotton-combo-80",
+    "name": "CareNSafe Premium Cotton Sanitary Pads",
+    "detail": "Combo | 80 Pads | 10 Month Pack",
+    "description": "A value-sized combo pack made with premium cotton.",
+    "pricePaise": 119900,
+    "tag": "Extra soft",
+    "variant": "mint",
+    "count": "80",
+    "active": true,
+    "sortOrder": 2
+  },
+  {
+    "storeId": "carensafe",
+    "sku": "CNS-COTTON-NORMAL-40",
+    "slug": "carensafe-cotton-normal-40",
+    "name": "CareNSafe Premium Cotton Sanitary Pads",
+    "detail": "Normal | 40 Pads | 5 Month Pack",
+    "description": "A comfortable everyday pack made with premium cotton.",
+    "pricePaise": 69900,
+    "tag": "Value pack",
+    "variant": "rose",
+    "count": "40",
+    "active": true,
+    "sortOrder": 3
+  }
+]

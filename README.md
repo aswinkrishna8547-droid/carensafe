@@ -87,9 +87,15 @@ Update the `.env` file with your database connection string:
 MONGODB_URI=mongodb+srv://<username>:<password>@<cluster-url>/<database>?retryWrites=true&w=majority
 ```
 
+#### Storefront scope
+
+The storefront currently supports product browsing and a local cart only. It does not
+provide customer sign-in, checkout, order recording, or payment processing.
+
 #### Start the development server
 
 ```bash
+npm run db:seed
 npm run dev
 ```
 
@@ -103,12 +109,13 @@ Create a `.env` file from the example (`cp .env.example .env`) and set:
 
 | Name | Required | Example | Description |
 | --- | --- | --- | --- |
-| `MONGODB_URI` | Yes | `mongodb+srv://user:pass@cluster0.example.mongodb.net/nextjs_template?retryWrites=true&w=majority` | MongoDB connection string used by the app and the end-to-end tests |
+| `MONGODB_URI` | Yes | `mongodb+srv://user:pass@cluster0.example.mongodb.net/carensafe?retryWrites=true&w=majority` | MongoDB connection string used by the app and the end-to-end tests |
 
 ## Project Structure
 
 - `app/` — Next.js App Router pages, layout, and global styles (`app/page.tsx` is the home page)
 - `db/connection-status.ts` — server-side MongoDB connection health check
+- `db/products.ts` / `db/catalog-seed.json` — product reads and initial catalog
 - `lib/mongodb.ts` — MongoDB client singleton (sets the `appName` connection metadata)
 - `components/ui/` — shadcn/ui components
 - `tests/e2e/` — Playwright end-to-end tests

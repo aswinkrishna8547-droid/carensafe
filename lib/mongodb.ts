@@ -1,4 +1,4 @@
-import { MongoClient, MongoClientOptions } from 'mongodb';
+import { Db, MongoClient, MongoClientOptions } from 'mongodb';
 
 const uri = process.env.MONGODB_URI;
 const options: MongoClientOptions = {
@@ -30,4 +30,13 @@ if (uri) {
 
 // Export a module-scoped MongoClient promise. By doing this in a
 // separate module, the client can be shared across functions.
-export default clientPromise; 
+export default clientPromise;
+
+export async function getMongoDb(): Promise<Db> {
+  if (!clientPromise) {
+    throw new Error("MONGODB_URI is required to access the database.");
+  }
+
+  const client = await clientPromise;
+  return client.db();
+}

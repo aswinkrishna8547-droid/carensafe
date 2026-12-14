@@ -3,8 +3,9 @@ import "./globals.css";
 import { inter } from "./fonts";
 
 export const metadata: Metadata = {
-  title: "Next.js + MongoDB",
-  description: "Use MongoDB with Next.js",
+  title: "CareNSafe | Stay Fresh. Stay Confident.",
+  description:
+    "Discover CareNSafe cotton comfort products with trusted quality and free shipping on orders above ₹390.",
 };
 
 export default function RootLayout({
@@ -13,7 +14,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} dark`}>
+    <html lang="en" className={inter.variable}>
       <body>{children}</body>
     </html>
   );
